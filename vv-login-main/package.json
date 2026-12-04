@@ -1,0 +1,32 @@
+{
+  "name": "vv-login",
+  "version": "1.0.0",
+  "description": "VV Login with a React frontend, Bun/Express API, and MongoDB Atlas",
+  "type": "module",
+  "main": "backend/server.ts",
+  "scripts": {
+    "start": "bun backend/server.ts",
+    "dev:backend": "bun --watch backend/server.ts",
+    "dev:frontend": "vite --config frontend/vite.config.ts",
+    "build:frontend": "vite build --config frontend/vite.config.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "express": "^5.3.0",
+    "mongoose": "^9.13.2",
+    "path": "^0.12.7",
+    "process": "^0.11.10",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.0",
+    "@types/react-dom": "^19.1.0",
+    "@vitejs/plugin-react": "^5.0.0",
+    "@types/bun": "^1.4.5",
+    "@types/express": "^5.0.6",
+    "typescript": "^7.0.2",
+    "vite": "^7.0.0"
+  }
+}
